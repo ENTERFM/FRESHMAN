@@ -1,0 +1,211 @@
+/* ============ ЦВЕТОВАЯ СХЕМА ============ */
+:root {
+  --navy:      #16213e;
+  --navy-2:    #1f2f57;
+  --blue:      #3567d8;
+  --blue-soft: #e8f0fc;
+  --bg-top:    #dfe9f8;
+  --bg-bottom: #c9d9f0;
+  --card:      #ffffff;
+  --text:      #16213e;
+  --muted:     #6b7a99;
+  --radius:    18px;
+  --shadow:    0 6px 18px rgba(22, 33, 62, .08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+  min-height: 100vh;
+}
+
+img { display: block; max-width: 100%; }
+
+a { text-decoration: none; color: inherit; }
+
+.page { max-width: 480px; margin: 0 auto; padding-bottom: 40px; }
+
+/* ============ ШАПКА ============ */
+.cover { height: 220px; overflow: hidden; background: var(--navy); }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+
+.brand { text-align: center; padding: 0 20px 26px; }
+
+.logo {
+  width: 112px; height: 112px;
+  margin: -56px auto 14px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  background: var(--navy);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(22, 33, 62, .25);
+}
+.logo img { width: 100%; height: 100%; object-fit: cover; }
+
+.brand-name {
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: 34px;
+  letter-spacing: 1px;
+  color: var(--navy);
+}
+
+.slogan { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 10px; }
+.slogan-line { flex: 1; max-width: 70px; height: 2px; background: var(--navy); opacity: .35; }
+.slogan-text { font-size: 15px; font-weight: 500; color: var(--muted); line-height: 1.25; }
+.slogan-text strong {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 26px;
+  letter-spacing: 2px;
+  color: var(--navy);
+  text-transform: uppercase;
+}
+
+/* ============ КОНТЕНТ ============ */
+.wrap { padding: 6px 20px 0; }
+
+/* --- Блоки отзывов и записи --- */
+.reviews, .booking {
+  background: var(--blue-soft);
+  border: 1px solid #d4e2f7;
+  border-radius: var(--radius);
+  padding: 24px 20px;
+  text-align: center;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+}
+
+.reviews h2, .booking-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 1.5px;
+  color: var(--navy);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.reviews p, .booking-sub {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+/* --- Кнопки геосервисов и записи --- */
+.geo-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--navy);
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none !important;
+  margin-top: 10px;
+  box-sizing: border-box;
+  transition: transform .2s ease, background .2s ease;
+}
+.geo-btn:hover { background: var(--navy-2); transform: translateY(-2px); }
+
+.geo-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.geo-ya   { background: #fc3f1d; color: #fff; }
+.geo-2gis { background: #00a651; color: #fff; font-size: 11px; }
+.geo-book { background: rgba(255,255,255,.18); color: #fff; }
+.geo-book svg { width: 16px; height: 16px; }
+
+/* --- Разделитель --- */
+.section-divider {
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+  margin: 8px 0 18px;
+}
+.divider-line { flex: 1; max-width: 70px; height: 2px; background: var(--navy); opacity: .35; }
+.divider-text {
+  font-size: 13px; font-weight: 600; color: var(--muted);
+  text-transform: lowercase; letter-spacing: .5px;
+}
+
+/* --- Карточки-ссылки --- */
+.card {
+  display: flex; align-items: center; gap: 14px;
+  width: 100%; background: var(--card);
+  border-radius: var(--radius); padding: 14px 16px; margin-bottom: 12px;
+  text-decoration: none; color: var(--text);
+  box-shadow: var(--shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(22, 33, 62, .14); }
+
+.card-ico {
+  flex: 0 0 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--blue-soft); color: var(--blue);
+}
+.card-ico svg { width: 22px; height: 22px; }
+
+.ico-vk     { background: #dce9ff; color: #0077ff; }
+.ico-tiktok { background: #e6ecf7; color: var(--navy); }
+.ico-clock  { background: #e6ecf7; color: var(--navy); }
+.ico-phone  { background: #d9f2e3; color: #1fa855; }
+.ico-user   { background: #e6ecf7; color: var(--navy); }
+
+.card-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.card-title { font-weight: 600; font-size: 15px; }
+.card-sub   { font-size: 12.5px; color: var(--muted); }
+
+.card-arrow { color: #b3c0d9; display: flex; }
+.card-arrow svg { width: 20px; height: 20px; }
+
+.card--info { cursor: default; }
+.card--info:hover { transform: none; box-shadow: var(--shadow); }
+
+/* ============ ПОДВАЛ ============ */
+.footer { text-align: center; font-size: 12.5px; color: var(--muted); padding: 18px 20px 0; }
+
+/* ============ АНИМАЦИЯ ============ */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.reviews, .booking, .card, .section-divider { animation: rise .5s ease both; }
+.reviews          { animation-delay: .05s; }
+.booking          { animation-delay: .10s; }
+.section-divider  { animation-delay: .14s; }
+.links .card:nth-child(1) { animation-delay: .18s; }
+.links .card:nth-child(2) { animation-delay: .24s; }
+.links .card:nth-child(3) { animation-delay: .30s; }
+.links .card:nth-child(4) { animation-delay: .36s; }
+.links .card:nth-child(5) { animation-delay: .42s; }
+.links .card:nth-child(6) { animation-delay: .48s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews, .booking, .card, .section-divider { animation: none; }
+}
+
+/* ============ АДАПТИВ ============ */
+@media (max-width: 400px) {
+  .cover { height: 180px; }
+  .brand-name { font-size: 28px; }
+  .reviews h2, .booking-title { font-size: 18px; }
+}
